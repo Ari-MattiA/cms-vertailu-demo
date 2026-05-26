@@ -15,6 +15,8 @@ app.get("/", (req, res) => {
 
 app.get("/api/articles", async (req, res) => {
     try {
+        console.log("CMS_URL:", CMS_URL);
+
         const response = await axios.get(
             `${CMS_URL}/api/articles?populate=*`
         );
