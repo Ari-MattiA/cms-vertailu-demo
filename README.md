@@ -229,3 +229,9 @@ Screenshots used in the report can be found in:
 ```txt
 screenshots/
 ```
+
+## Final demo preview
+
+Example output from the completed React + Strapi integration:
+
+![Final demo](screenshots/final-demo-with-avatar.png)
