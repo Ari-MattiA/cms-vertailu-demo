@@ -167,7 +167,42 @@ Decap seems useful for static websites and blogs but less suitable for dynamic s
 
 ---
 
-## 4. Risks and licensing
+## 4. CMS scoring
+
+Scoring scale:
+
+1 = Weak  
+2 = Fair  
+3 = Moderate  
+4 = Good  
+5 = Excellent
+
+| CMS | License | Integration | APIs | Content features | Deployment | Security | Documentation | Cost | Total |
+|------|----------|-------------|------|-------------------|-------------|----------|---------------|------|-------|
+| Strapi | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 38 |
+| Payload | 5 | 5 | 5 | 4 | 4 | 4 | 4 | 5 | 36 |
+| Keystone | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 34 |
+| Directus | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 4 | 33 |
+| CrafterCMS | 4 | 3 | 4 | 5 | 3 | 4 | 4 | 3 | 30 |
+| Decap CMS | 5 | 2 | 2 | 2 | 5 | 3 | 4 | 5 | 28 |
+
+Strapi received the highest score because practical testing showed easy setup, good documentation and smooth integration with React and Node.js.
+
+Score justification:
+
+Strapi received the highest score because practical testing showed strong React and Node.js integration, easy setup process and good documentation.
+
+Payload CMS scored highly because of its TypeScript support and modern architecture, but it has a smaller ecosystem.
+
+Keystone scored slightly lower because it appears more developer-oriented and may require additional technical knowledge.
+
+Directus provides strong API functionality but licensing considerations may require attention.
+
+CrafterCMS performed well in Java environments but deployment complexity reduced its overall score.
+
+Decap CMS received the lowest score because its Git-based workflow and limited dynamic content support did not fit the selected use case particularly well.
+
+## 5. Risks and licensing
 
 Different CMS platforms introduce different risks.
 
@@ -179,7 +214,7 @@ Open-source solutions were prioritized because they reduce dependency on vendor-
 
 ---
 
-## 5. Recommendation
+## 6. Recommendation
 
 After comparing different alternatives and building a practical demo, Strapi was selected as the recommended CMS.
 
@@ -199,7 +234,7 @@ The administration interface also made it easier to understand how content struc
 
 ---
 
-## 6. Demo implementation
+## 7. Demo implementation
 
 The demo was implemented using:
 
@@ -236,7 +271,7 @@ After creating the content models and relationships, content retrieval through A
 
 ---
 
-## 7. Screenshots
+## 8. Screenshots
 
 ### React frontend
 
@@ -272,7 +307,7 @@ Practical testing was useful because technical documentation alone did not alway
 
 This project also demonstrated that practical implementation gives a better understanding than documentation alone. Some issues, such as port conflicts and local configuration problems, only became visible during actual development work.
 
-## 8. Sources
+## 9. Sources
 
 - https://strapi.io
 - https://payloadcms.com
