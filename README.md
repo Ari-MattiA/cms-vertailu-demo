@@ -117,6 +117,18 @@ npm install
 node server.js
 ```
 
+Backend runs on:
+
+```txt
+http://localhost:3000
+```
+
+API endpoint:
+
+```txt
+http://localhost:3000/api/articles
+```
+
 ---
 
 ### 4. Start frontend
