@@ -297,6 +297,10 @@ After creating the content models and relationships, content retrieval through A
 
 ![API response](screenshots/strapi-api-response.png)
 
+### Final React demo with author avatar
+
+![Final React demo with avatar](screenshots/final-demo-with-avatar.png)
+
 ---
 
 ## Final thoughts

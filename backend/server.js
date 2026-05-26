@@ -18,7 +18,7 @@ app.get("/api/articles", async (req, res) => {
         console.log("CMS_URL:", CMS_URL);
 
         const response = await axios.get(
-            `${CMS_URL}/api/articles?populate=*`
+            `${CMS_URL}/api/articles?populate[author][populate]=Avatar`
         );
 
         res.json(response.data);
