@@ -235,3 +235,9 @@ screenshots/
 Example output from the completed React + Strapi integration:
 
 ![Final demo](screenshots/final-demo-with-avatar.png)
+
+## Test users
+
+Strapi administrator account is created locally during first startup.
+
+No predefined test users are included.
