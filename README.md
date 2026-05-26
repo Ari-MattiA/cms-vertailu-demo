@@ -1,1 +1,231 @@
-# CMS vertailu ja demo 
+# CMS Comparison Demo – NordicBridge
+
+This project evaluates CMS solutions suitable for Java / Node.js / React environments and demonstrates a practical implementation using Strapi CMS.
+
+The selected CMS for the practical implementation was Strapi.
+
+Reason for selection:
+
+- Open-source MIT license
+- Self-hosted deployment
+- Easy React integration
+- Strong Node.js compatibility
+- REST and GraphQL API support
+- Browser-based administration interface
+
+---
+
+## Architecture
+
+Project structure:
+
+CMS (Strapi)
+↓
+Node.js + Express backend
+↓
+React frontend
+
+The backend retrieves content from Strapi and exposes its own API endpoint to the frontend.
+
+Example:
+
+```txt
+GET /api/articles
+```
+
+---
+
+## Technologies used
+
+Frontend:
+
+- React
+- Vite
+
+Backend:
+
+- Node.js
+- Express
+
+CMS:
+
+- Strapi
+- SQLite
+
+---
+
+## Project structure
+
+```txt
+cms-vertailu-demo/
+├── backend/
+├── cms/
+├── frontend/
+├── screenshots/
+├── README.md
+└── RAPORTTI.md
+```
+
+---
+
+## Environment variables
+
+Create:
+
+backend/.env
+
+Example:
+
+```env
+CMS_URL=http://localhost:1338
+PORT=3000
+```
+
+---
+
+## Installation
+
+### 1. Clone repository
+
+```bash
+git clone <repository-url>
+```
+
+---
+
+### 2. Start CMS
+
+```bash
+cd cms
+npm install
+npm run develop
+```
+
+Default:
+
+```txt
+http://localhost:1338/admin
+```
+
+---
+
+### 3. Start backend
+
+```bash
+cd backend
+npm install
+node server.js
+```
+
+---
+
+### 4. Start frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend:
+
+```txt
+http://localhost:5174
+```
+
+---
+
+## CMS setup
+
+Create content types:
+
+Author
+
+Fields:
+
+- Name
+- Bio
+- Avatar
+
+Article
+
+Fields:
+
+- Title
+- Content
+- Cover image
+- Relation → Author
+
+Publish content after creation.
+
+---
+
+## Demo functionality
+
+Implemented:
+
+- Two content types
+- Relation between content types
+- REST API
+- Backend integration
+- React frontend integration
+- Content management through CMS
+- Media support
+
+---
+
+## Local test content
+
+Author:
+
+```txt
+Ari-Matti Ahapainen
+Information and Communication Technology engineering student
+```
+
+Article:
+
+```txt
+NordicBridge launches modern content management platform initiative
+```
+
+## Development notes
+
+When starting Strapi for the first time, create an administrator account through:
+
+http://localhost:1338/admin
+
+After login:
+
+1. Create Author content type
+2. Create Article content type
+3. Add relation: Article → Author
+4. Publish content
+
+Public API permissions:
+
+Settings → Users & Permissions → Public
+
+Enable:
+
+- Article → find
+- Article → findOne
+- Author → find
+- Author → findOne
+
+
+---
+
+## Known limitations
+
+This project uses SQLite and local development configuration.
+
+Production environments would require stronger authentication, environment separation and deployment configuration.
+
+## Screenshots
+
+Screenshots used in the report can be found in:
+
+```txt
+screenshots/
+```
