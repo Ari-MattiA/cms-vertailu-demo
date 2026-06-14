@@ -1,6 +1,9 @@
 # CMS Comparison Demo – NordicBridge
+## Project Overview
 
-This project evaluates CMS solutions suitable for Java / Node.js / React environments and demonstrates a practical implementation using Strapi CMS.
+The purpose of this project was to evaluate modern CMS platforms suitable for Java, Node.js and React environments and implement a proof-of-concept solution using Strapi CMS.
+
+The project demonstrates content management, backend integration and frontend content delivery using a modern JavaScript technology stack.
 
 The selected CMS for the practical implementation was Strapi.
 
@@ -253,3 +256,15 @@ Example output from the completed React + Strapi integration:
 Strapi administrator account is created locally during first startup.
 
 No predefined test users are included.
+
+## Learning Outcomes
+
+During this project I learned:
+
+- Headless CMS architecture
+- Strapi CMS administration
+- REST API integration
+- Backend development with Node.js and Express
+- Frontend development with React
+- Content modeling and data relationships
+- Full-stack application architecture
